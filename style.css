@@ -319,7 +319,7 @@ h4 {
 }
 
 /* mobile */
-@media (max-width: 768px) {
+@media (max-width: 900px) {
   .hamburger {
     display: block;
   }
