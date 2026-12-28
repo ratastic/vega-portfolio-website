@@ -77,7 +77,9 @@ body {
     grid-gap: 1rem;
 }
 
-.tile img{
+.tile img,
+.tile2 img,
+.tile3 img{
     width: 100%;
     height: 100%;
     object-fit: cover;
@@ -85,20 +87,37 @@ body {
 
 .tile:nth-child(1),
 .tile:nth-child(5),
-.tile:nth-child(8){
+.tile:nth-child(8),
+.tile2:nth-child(1),
+.tile2:nth-child(9),
+.tile2:nth-child(8){
     grid-column: span 4;
     grid-row: span 2;
 }
 
 .tile:nth-child(2),
 .tile:nth-child(3),
-.tile:nth-child(4){
+.tile:nth-child(4),
+.tile2:nth-child(2),
+.tile2:nth-child(3),
+.tile2:nth-child(7),
+.tile2:nth-child(10),
+.tile2:nth-child(11){
     grid-column: span 2;
 }
 
 .tile:nth-child(6),
-.tile:nth-child(7){
+.tile:nth-child(7),
+.tile2:nth-child(5),
+.tile2:nth-child(6),
+.tile2:nth-child(12),
+.tile2:nth-child(13),
+.tile3{
     grid-column: span 3;
+}
+
+.tile2:nth-child(4){
+  grid-column: span 6;
 }
 
 .header-image {
